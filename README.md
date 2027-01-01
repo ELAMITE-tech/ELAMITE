@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="assets/elamite-emblem.png" width="220" alt="ELAMITE Emblem">
+</p>
+
+<h1 align="center">ELAMITE</h1>
+
+<p align="center">
+  <strong>Rooted in Heritage. Built for the Future.</strong>
+</p>
 # ELAMITE
 
 ### Rooted in Heritage. Built for the Future.
